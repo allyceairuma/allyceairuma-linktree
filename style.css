@@ -1,0 +1,119 @@
+:root {
+    --neon: #9b5cff;
+    --neon-soft: rgba(155, 92, 255, 0.35);
+    --neon-border: rgba(155, 92, 255, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(270deg, #050505, #0b0f1a, #050505);
+    background-size: 400% 400%;
+    animation: bgMove 18s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eaeaea;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 38px 26px;
+    border-radius: 22px;
+    background: rgba(10, 10, 15, 0.75);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--neon-border);
+    box-shadow:
+        0 0 25px rgba(0, 0, 0, 0.9),
+        0 0 40px var(--neon-soft);
+    text-align: center;
+}
+
+.fade-in {
+    animation: fadeUp 1.1s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.avatar {
+    width: 118px;
+    height: 118px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 18px;
+    border: 2px solid var(--neon);
+    box-shadow: 0 0 18px var(--neon-soft);
+}
+
+h1 {
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.bio {
+    font-size: 13.5px;
+    opacity: 0.75;
+    margin-bottom: 28px;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #eaeaea;
+    padding: 15px;
+    border-radius: 14px;
+    background: linear-gradient(
+        135deg,
+        rgba(155, 92, 255, 0.18),
+        rgba(124, 58, 237, 0.35)
+    );
+    border: 1px solid var(--neon-border);
+    box-shadow: 0 0 14px var(--neon-soft);
+    transition: all 0.35s ease;
+}
+
+.links a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 26px rgba(155, 92, 255, 0.85);
+}
+
+footer {
+    margin-top: 28px;
+    font-size: 11.5px;
+    opacity: 0.55;
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
