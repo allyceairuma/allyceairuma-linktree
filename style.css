@@ -117,3 +117,10 @@ footer {
     z-index: -1;
     pointer-events: none;
 }
+
+@media (hover: none) {
+    .links a:hover {
+        transform: none;
+        box-shadow: 0 0 14px var(--neon-soft);
+    }
+}
